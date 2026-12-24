@@ -1,0 +1,11 @@
+{
+ "version": "2.1.0",
+ "notes": "- Music tab: put a song over your clips or collage, starting at its best part\n- Batch mode: random songs under many clips, cut to the drops\n- Collage export, and clips from several videos in one video\n- Drag and zoom the timeline and selection\n- Clipper can now update itself",
+ "files": [
+  "clipper.pyw",
+  "README.txt",
+  "Clipper.bat",
+  "build_exe.bat",
+  "requirements.txt"
+ ]
+}

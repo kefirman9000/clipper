@@ -1,0 +1,4 @@
+*.bat -text
+*.pyw text eol=lf
+*.json text eol=lf
+*.txt -text
